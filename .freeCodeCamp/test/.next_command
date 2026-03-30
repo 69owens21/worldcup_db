@@ -43,3 +43,7 @@ chmod +x insert_data.sh
 ls --color=auto -l
 \d
 ./insert_data.sh
+pg_dump -cC --inserts -U freecodecamp worldcup > worldcup.sql
+git init
+git branch -M main
+git add .
